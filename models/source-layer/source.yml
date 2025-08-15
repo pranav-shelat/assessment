@@ -10,5 +10,5 @@ sources:
         description: One record per person who has purchased one or more items
       - name: product
       - name: supplier
-      - name: order
+      - name: order_new
       - name: orderitem
