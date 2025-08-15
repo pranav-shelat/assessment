@@ -1,0 +1,14 @@
+version: 2
+
+sources:
+  - name: sales
+    database: source_db
+    schema: sales
+    description: Sales data 
+    tables:
+      - name: customer
+        description: One record per person who has purchased one or more items
+      - name: product
+      - name: supplier
+      - name: order_new
+      - name: orderitem
